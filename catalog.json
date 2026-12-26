@@ -34,6 +34,14 @@
       "path": "skills/dotnet-webapi/SKILL.md"
     },
     {
+      "name": "trip-planning",
+      "description": "Guides a user step by step through preparing a trip, vacation, tour, or excursion: trip brief, route, budget, documents, bookings, day-by-day plan, deadline calendar, checklists, and final readiness check. USE FOR: planning a trip, vacation, tour, weekend getaway, or excursion; building an itinerary, trip budget, preparation schedule, document or packing checklist; checking readiness before departure; resuming an existing travel plan (plan a trip, vacation, itinerary, travel checklist, поездка, отпуск, экскурсия, маршрут). DO NOT USE FOR: booking, paying for, or cancelling travel on the user's behalf; single-fact lookups such as one ticket price or hotel address; legal visa or medical advice; or C#/.NET and API design work.",
+      "category": "process",
+      "tags": "travel, trip-planning, itinerary, vacation, excursion, checklist, budget",
+      "version": "1.0.0",
+      "path": "skills/trip-planning/SKILL.md"
+    },
+    {
       "name": "ub-mode",
       "description": "Follow the reduced principles when writing or changing code. Every change follows First Make it Work, then Then Make it Right, then Follow Practice. Use when the user runs /ub-mode or asks for the reduced principles.",
       "category": "process",
